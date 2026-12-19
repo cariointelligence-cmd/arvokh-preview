@@ -175,6 +175,7 @@ a { color: inherit; }
   font-family: var(--mono); font-size: 0.72rem; color: var(--muted);
   padding-top: 4px;
 }
+.photo-caption span:last-child { white-space: nowrap; flex-shrink: 0; }
 
 /* Section Scaffolding */
 .sec { padding: 84px 0; border-bottom: 1px solid var(--hairline); }
